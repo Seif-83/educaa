@@ -64,7 +64,7 @@ window.onscroll = () =>{
 }
 
 // --- LOGIN PAGE LOGIC ---
-if (window.location.pathname.endsWith('login.html')) {
+if (window.location.pathname.endsWith('index.html')) {
    // Replace Guest with username if available
    const username = localStorage.getItem('username');
    if (username) {
